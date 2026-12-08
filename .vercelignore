@@ -1,0 +1,7 @@
+# Vercel builds from source; keep local artefacts and private files out of the upload.
+node_modules
+dist
+.env
+.env.*
+!.env.example
+Vimalraj M.pdf
