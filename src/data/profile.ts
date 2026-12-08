@@ -54,8 +54,8 @@ export const profile: Profile = {
   email: 'vimalraj31018@gmail.com',
   phone: { display: '+91 91767 08282', href: 'tel:+919176708282' },
   social: {
-    linkedin: '',
-    github: '',
+    linkedin: 'https://www.linkedin.com/in/vimalraj-m-680b77259/',
+    github: 'https://github.com/vimalraj0310',
   },
   resume: {
     href: '/Vimalraj_Full_Stack_Developer_Resume.pdf',
